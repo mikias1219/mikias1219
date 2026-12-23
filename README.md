@@ -144,6 +144,7 @@ I'm **Mikias Abate** — a software engineer building **AI systems**, **data pro
 ### Recent Activity
 
 <!--START_SECTION:activity-->
+- **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
 - **Push** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-12-07
 - **Push** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-12-06
 - **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-11-30
@@ -151,7 +152,6 @@ I'm **Mikias Abate** — a software engineer building **AI systems**, **data pro
 - **Create** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
 - **Create** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
 - **Create** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
-- **Push** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
 - **Push** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
 - **Push** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
 <!--END_SECTION:activity-->
