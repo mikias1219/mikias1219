@@ -147,12 +147,12 @@ I'm **Mikias Abate** — a software engineer building **AI systems**, **data pro
 - **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
 - **Create** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
 - **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
-- **Push** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-12-07
-- **Push** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-12-06
-- **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-11-30
+- **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
+- **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
+- **Create** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
+- **Push** in [`Personal_website`](https://github.com/mikias1219/Personal_website) — 2026-12-23
 - **PullRequest** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-27
 - **PullRequest** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-27
-- **PullRequest** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
 - **PullRequest** in [`AI-Agent`](https://github.com/mikias1219/AI-Agent) — 2026-11-26
 <!--END_SECTION:activity-->
 
